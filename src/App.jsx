@@ -142,9 +142,8 @@ link: 'https://huggingface.co/spaces/sivasaiatchyut/finsight-ai'
       company: 'Uplifty',
       period: 'Aug 2025 - Feb 2026',
       highlights: [
-        'Built and deployed an NLP text-moderation system (DistilBERT, RNN, and a rules engine) on Google Cloud Run, replacing paid third-party moderation APIs with a self-hosted pipeline',
-        'Standardized ML deployment workflows across a 6-engineer team, cutting model configuration overhead and shortening the turnaround for product demos',
-        'Analyzed model performance on live usage data, identifying error patterns and edge cases that continuously improved moderation accuracy across production environments'
+        'Built the text-moderation dataset from scratch and trained the classifiers behind it, including a DistilBERT model and a deployed TF-IDF and logistic-regression version on Google Cloud',
+        'Coordinated the moderation workstream as team lead: proposed a shared table of screen ownership that stopped duplicated work, and organized role assignments and documentation'
       ]
     },
     {
