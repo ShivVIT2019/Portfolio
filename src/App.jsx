@@ -42,11 +42,11 @@ export default function Portfolio() {
       metrics: [        { label: 'ROC-AUC', value: '0.8932', icon: BarChart3 },
         { label: 'Sessions', value: '12.3K', icon: Cpu }
       ],
-      tech: ['Python', 'Random Forest', 'FastAPI', 'React', 'ChromaDB', 'Docker'],
-      description: 'Built end-to-end ML system on 12,330 user sessions with 17 behavioral features. Extended with a RAG-powered AI Assistant using Google Gemini, ChromaDB, and Sentence Transformers. FastAPI backend with 8 endpoints deployed on Google Cloud Run.',
+      tech: ['Python', 'Random Forest', 'FastAPI', 'React', 'ChromaDB', 'Docker', 'Nebius Token Factory', 'fastembed'],
+      description: 'Built end-to-end ML system on 12,330 user sessions with 17 behavioral features. Extended with a RAG-powered AI Assistant using Nebius Token Factory, ChromaDB, and fastembed. FastAPI backend with 8 endpoints deployed on Render with a React frontend on GitHub Pages.',
       achievements: [
         'Trained a Random Forest classifier reaching 0.8932 ROC-AUC; handled the 15.47% class imbalance with precision-recall optimization',
-        'Added a RAG-powered AI Assistant using Google Gemini, ChromaDB, and Sentence Transformers, enabling natural language Q&A over campaign analytics data',
+        'Migrated the RAG assistant from Google Gemini to Nebius Token Factory through the OpenAI-compatible SDK (four-line swap) and replaced sentence-transformers with fastembed (ONNX), shrinking the Docker image by over 85% to fit free-tier hosting',
         'Designed a FastAPI backend with 8 REST endpoints for real-time and batch inference, plus a React dashboard for KPI monitoring',
         'Built a simulated A/B test endpoint that exposes the spend-reduction vs buyer-coverage trade-off curve at different confidence thresholds, so an analyst picks the operating point'
       ],
