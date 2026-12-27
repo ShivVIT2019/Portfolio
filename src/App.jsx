@@ -45,7 +45,7 @@ export default function Portfolio() {
       tech: ['Python', 'Random Forest', 'FastAPI', 'React', 'ChromaDB', 'Docker', 'Nebius Token Factory', 'fastembed'],
       description: 'Built end-to-end ML system on 12,330 user sessions with 17 behavioral features. Extended with a RAG-powered AI Assistant using Nebius Token Factory, ChromaDB, and fastembed. FastAPI backend with 8 endpoints deployed on Render with a React frontend on GitHub Pages.',
       achievements: [
-        'Trained a Random Forest classifier reaching 0.8932 ROC-AUC and 2.45x lift over random in an A/B simulation; handled the 15.47% class imbalance with precision-recall optimization',
+        'Trained a Random Forest classifier reaching 0.8932 ROC-AUC and 2.93x precision lift over random on a stratified held-out test set (296 vs 101 real buyers out of 652 contacted); handled the 15.47% class imbalance with precision-recall optimization',
         'Migrated the RAG assistant from Google Gemini to Nebius Token Factory through the OpenAI-compatible SDK (four-line swap) and replaced sentence-transformers with fastembed (ONNX), shrinking the Docker image by over 85% to fit free-tier hosting',
         'Designed a FastAPI backend with 8 REST endpoints for real-time and batch inference, plus a React dashboard for KPI monitoring',
         'Built a simulated A/B test endpoint that exposes the spend-reduction vs buyer-coverage trade-off curve at different confidence thresholds, so an analyst picks the operating point'
